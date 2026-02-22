@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-21T20:50:12 IST" name="Suite" finished-at="2026-02-21T20:50:39 IST" duration-ms="27191">
+    <groups>
+    </groups>
+    <test started-at="2026-02-21T20:50:12 IST" name="Test" finished-at="2026-02-21T20:50:39 IST" duration-ms="27191">
+      <class name="test.AdactinHotelAppEndToEndTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:test.AdactinHotelAppEndToEndTest@169bb4dd]" started-at="2026-02-21T20:47:07 IST" name="setUp" finished-at="2026-02-21T20:50:12 IST" duration-ms="185448" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="login()[pri:0, instance:test.AdactinHotelAppEndToEndTest@169bb4dd]" started-at="2026-02-21T20:50:12 IST" name="login" finished-at="2026-02-21T20:50:12 IST" duration-ms="190" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="verify_login()[pri:1, instance:test.AdactinHotelAppEndToEndTest@169bb4dd]" started-at="2026-02-21T20:50:12 IST" name="verify_login" finished-at="2026-02-21T20:50:17 IST" duration-ms="4937" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_login -->
+        <test-method signature="searchHotel()[pri:2, instance:test.AdactinHotelAppEndToEndTest@169bb4dd]" started-at="2026-02-21T20:50:17 IST" name="searchHotel" finished-at="2026-02-21T20:50:19 IST" duration-ms="2045" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchHotel -->
+        <test-method signature="verify_searchHotel()[pri:3, instance:test.AdactinHotelAppEndToEndTest@169bb4dd]" started-at="2026-02-21T20:50:19 IST" name="verify_searchHotel" finished-at="2026-02-21T20:50:19 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_searchHotel -->
+        <test-method signature="select_hotel()[pri:4, instance:test.AdactinHotelAppEndToEndTest@169bb4dd]" started-at="2026-02-21T20:50:19 IST" name="select_hotel" finished-at="2026-02-21T20:50:22 IST" duration-ms="2398" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- select_hotel -->
+        <test-method signature="verify_selectHotel()[pri:5, instance:test.AdactinHotelAppEndToEndTest@169bb4dd]" started-at="2026-02-21T20:50:22 IST" name="verify_selectHotel" finished-at="2026-02-21T20:50:22 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_selectHotel -->
+        <test-method signature="book_hotel()[pri:6, instance:test.AdactinHotelAppEndToEndTest@169bb4dd]" started-at="2026-02-21T20:50:22 IST" name="book_hotel" finished-at="2026-02-21T20:50:39 IST" duration-ms="17532" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- book_hotel -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.AdactinHotelAppEndToEndTest@169bb4dd]" started-at="2026-02-21T20:50:40 IST" name="tearDown" finished-at="2026-02-21T20:50:40 IST" duration-ms="161" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- test.AdactinHotelAppEndToEndTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
